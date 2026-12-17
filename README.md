@@ -2,7 +2,7 @@
 
 ![make.fun bounty](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef.svg)
 ![rank](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/Xyzar29/morn17b-robot-bakes-bread/rank.svg)
-![reward](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/reward.svg)
+![reward](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/Xyzar29/morn17b-robot-bakes-bread/reward.svg)
 
 A tiny, earnest kitchen robot — chef hat knocked askew, apron and face dusted
 in flour, oven mitts on — proudly hoists a hilariously lopsided sourdough
