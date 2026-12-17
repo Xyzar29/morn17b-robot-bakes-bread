@@ -1,8 +1,8 @@
 # Ta-Da! A Tiny Robot Baker and His Very Lopsided Loaf
 
-![make.fun bounty](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef.svg)
-![rank](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/Xyzar29/morn17b-robot-bakes-bread/rank.svg)
-![reward](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/Xyzar29/morn17b-robot-bakes-bread/reward.svg)
+[![make.fun bounty](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
+[![rank](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/Xyzar29/morn17b-robot-bakes-bread/rank.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/leaderboard)
+[![reward](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/Xyzar29/morn17b-robot-bakes-bread/reward.svg)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
 
 A tiny, earnest kitchen robot — chef hat knocked askew, apron and face dusted
 in flour, oven mitts on — proudly hoists a hilariously lopsided sourdough
